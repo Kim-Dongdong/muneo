@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-03-25T14:51:29",
+  "note": "데이터 100개 수집 후 파싱 성능 올리기 전 기록",
+  "phase1": {
+    "status": "ok",
+    "metrics": {
+      "data_count": 100,
+      "parsed_count": 100,
+      "coverage_rate": 100.0,
+      "consistency_rate": 77.0,
+      "duplicate_rate": 0.0,
+      "size_missing_rate": 0.0
+    },
+    "goals": {
+      "coverage_rate ≥ 80%": true,
+      "consistency_rate ≥ 90%": false,
+      "duplicate_rate = 0%": true,
+      "size_missing_rate ≤ 10%": true
+    }
+  },
+  "phase2": {
+    "status": "ok",
+    "metrics": {
+      "golden_count": 20,
+      "evaluated_count": 20,
+      "avg_cost_error_%": 4.1,
+      "avg_cat_error_%": 10.3,
+      "avg_missing_rate_%": 2.9
+    },
+    "goals": {
+      "avg_cost_error ≤ 5%": true,
+      "avg_cat_error ≤ 10%": false,
+      "avg_missing_rate = 0%": false
+    }
+  },
+  "phase3": {
+    "status": "skipped",
+    "reason": "rag_testset.json 없음",
+    "metrics": {},
+    "goals": {}
+  },
+  "phase4": {
+    "status": "not_implemented",
+    "metrics": {},
+    "goals": {}
+  }
+}

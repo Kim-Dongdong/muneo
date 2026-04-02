@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "WebFetch(domain:trychroma.com)",
+      "WebSearch",
+      "WebFetch(domain:docs.trychroma.com)",
+      "WebFetch(domain:docs.n8n.io)",
+      "Bash(python3:*)",
+      "Read(//c/Users/computer/Desktop/4-1/종합프로젝트//**)"
+    ]
+  }
+}

@@ -1,0 +1,987 @@
+{
+  "batch_id": "msgbatch_0121D1yqyDT3bW8AuhS4txTL",
+  "submitted_at": "2026-03-22T18:46:45",
+  "total_requests": 196,
+  "meta": {
+    "845986__0__0": {
+      "article_id": "845986",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "845986__0__1": {
+      "article_id": "845986",
+      "img_idx": 0,
+      "chunk_idx": 1
+    },
+    "879007__0__0": {
+      "article_id": "879007",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "879007__0__1": {
+      "article_id": "879007",
+      "img_idx": 0,
+      "chunk_idx": 1
+    },
+    "847006__0__0": {
+      "article_id": "847006",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "847006__0__1": {
+      "article_id": "847006",
+      "img_idx": 0,
+      "chunk_idx": 1
+    },
+    "847760__0__0": {
+      "article_id": "847760",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "847760__1__0": {
+      "article_id": "847760",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "847760__1__1": {
+      "article_id": "847760",
+      "img_idx": 1,
+      "chunk_idx": 1
+    },
+    "847763__0__0": {
+      "article_id": "847763",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "847763__1__0": {
+      "article_id": "847763",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "847763__1__1": {
+      "article_id": "847763",
+      "img_idx": 1,
+      "chunk_idx": 1
+    },
+    "847775__0__0": {
+      "article_id": "847775",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "847775__1__0": {
+      "article_id": "847775",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "847775__2__0": {
+      "article_id": "847775",
+      "img_idx": 2,
+      "chunk_idx": 0
+    },
+    "848316__0__0": {
+      "article_id": "848316",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "848316__1__0": {
+      "article_id": "848316",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "848316__2__0": {
+      "article_id": "848316",
+      "img_idx": 2,
+      "chunk_idx": 0
+    },
+    "848316__2__1": {
+      "article_id": "848316",
+      "img_idx": 2,
+      "chunk_idx": 1
+    },
+    "848322__0__0": {
+      "article_id": "848322",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "848322__1__0": {
+      "article_id": "848322",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "848322__1__1": {
+      "article_id": "848322",
+      "img_idx": 1,
+      "chunk_idx": 1
+    },
+    "849623__0__0": {
+      "article_id": "849623",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "850059__0__0": {
+      "article_id": "850059",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "850059__1__0": {
+      "article_id": "850059",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "850059__1__1": {
+      "article_id": "850059",
+      "img_idx": 1,
+      "chunk_idx": 1
+    },
+    "850059__2__0": {
+      "article_id": "850059",
+      "img_idx": 2,
+      "chunk_idx": 0
+    },
+    "851011__0__0": {
+      "article_id": "851011",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "851011__1__0": {
+      "article_id": "851011",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "851011__1__1": {
+      "article_id": "851011",
+      "img_idx": 1,
+      "chunk_idx": 1
+    },
+    "851011__2__0": {
+      "article_id": "851011",
+      "img_idx": 2,
+      "chunk_idx": 0
+    },
+    "851450__0__0": {
+      "article_id": "851450",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "851450__1__0": {
+      "article_id": "851450",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "851450__1__1": {
+      "article_id": "851450",
+      "img_idx": 1,
+      "chunk_idx": 1
+    },
+    "851450__2__0": {
+      "article_id": "851450",
+      "img_idx": 2,
+      "chunk_idx": 0
+    },
+    "851461__0__0": {
+      "article_id": "851461",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "851461__1__0": {
+      "article_id": "851461",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "851461__1__1": {
+      "article_id": "851461",
+      "img_idx": 1,
+      "chunk_idx": 1
+    },
+    "852543__0__0": {
+      "article_id": "852543",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "852543__1__0": {
+      "article_id": "852543",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "852543__2__0": {
+      "article_id": "852543",
+      "img_idx": 2,
+      "chunk_idx": 0
+    },
+    "852543__2__1": {
+      "article_id": "852543",
+      "img_idx": 2,
+      "chunk_idx": 1
+    },
+    "852549__0__0": {
+      "article_id": "852549",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "852549__1__0": {
+      "article_id": "852549",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "852549__2__0": {
+      "article_id": "852549",
+      "img_idx": 2,
+      "chunk_idx": 0
+    },
+    "852549__2__1": {
+      "article_id": "852549",
+      "img_idx": 2,
+      "chunk_idx": 1
+    },
+    "853440__0__0": {
+      "article_id": "853440",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "853440__1__0": {
+      "article_id": "853440",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "853440__1__1": {
+      "article_id": "853440",
+      "img_idx": 1,
+      "chunk_idx": 1
+    },
+    "853440__1__2": {
+      "article_id": "853440",
+      "img_idx": 1,
+      "chunk_idx": 2
+    },
+    "854012__0__0": {
+      "article_id": "854012",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "854012__0__1": {
+      "article_id": "854012",
+      "img_idx": 0,
+      "chunk_idx": 1
+    },
+    "854012__0__2": {
+      "article_id": "854012",
+      "img_idx": 0,
+      "chunk_idx": 2
+    },
+    "854582__0__0": {
+      "article_id": "854582",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "854582__0__1": {
+      "article_id": "854582",
+      "img_idx": 0,
+      "chunk_idx": 1
+    },
+    "854794__0__0": {
+      "article_id": "854794",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "854794__0__1": {
+      "article_id": "854794",
+      "img_idx": 0,
+      "chunk_idx": 1
+    },
+    "854794__0__2": {
+      "article_id": "854794",
+      "img_idx": 0,
+      "chunk_idx": 2
+    },
+    "855359__0__0": {
+      "article_id": "855359",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "855359__1__0": {
+      "article_id": "855359",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "855359__2__0": {
+      "article_id": "855359",
+      "img_idx": 2,
+      "chunk_idx": 0
+    },
+    "855359__2__1": {
+      "article_id": "855359",
+      "img_idx": 2,
+      "chunk_idx": 1
+    },
+    "855653__0__0": {
+      "article_id": "855653",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "855653__1__0": {
+      "article_id": "855653",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "855653__1__1": {
+      "article_id": "855653",
+      "img_idx": 1,
+      "chunk_idx": 1
+    },
+    "855653__1__2": {
+      "article_id": "855653",
+      "img_idx": 1,
+      "chunk_idx": 2
+    },
+    "856045__0__0": {
+      "article_id": "856045",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "856045__1__0": {
+      "article_id": "856045",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "856045__2__0": {
+      "article_id": "856045",
+      "img_idx": 2,
+      "chunk_idx": 0
+    },
+    "856045__2__1": {
+      "article_id": "856045",
+      "img_idx": 2,
+      "chunk_idx": 1
+    },
+    "856109__0__0": {
+      "article_id": "856109",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "856109__1__0": {
+      "article_id": "856109",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "856109__1__1": {
+      "article_id": "856109",
+      "img_idx": 1,
+      "chunk_idx": 1
+    },
+    "857212__0__0": {
+      "article_id": "857212",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "857212__1__0": {
+      "article_id": "857212",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "857212__1__1": {
+      "article_id": "857212",
+      "img_idx": 1,
+      "chunk_idx": 1
+    },
+    "875479__0__0": {
+      "article_id": "875479",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "875479__1__0": {
+      "article_id": "875479",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "875713__0__0": {
+      "article_id": "875713",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "875713__1__0": {
+      "article_id": "875713",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "875713__1__1": {
+      "article_id": "875713",
+      "img_idx": 1,
+      "chunk_idx": 1
+    },
+    "875715__0__0": {
+      "article_id": "875715",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "875715__1__0": {
+      "article_id": "875715",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "875715__1__1": {
+      "article_id": "875715",
+      "img_idx": 1,
+      "chunk_idx": 1
+    },
+    "875716__0__0": {
+      "article_id": "875716",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "875716__1__0": {
+      "article_id": "875716",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "875716__1__1": {
+      "article_id": "875716",
+      "img_idx": 1,
+      "chunk_idx": 1
+    },
+    "876579__0__0": {
+      "article_id": "876579",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "876579__1__0": {
+      "article_id": "876579",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "876579__1__1": {
+      "article_id": "876579",
+      "img_idx": 1,
+      "chunk_idx": 1
+    },
+    "876810__0__0": {
+      "article_id": "876810",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "876810__1__0": {
+      "article_id": "876810",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "876810__1__1": {
+      "article_id": "876810",
+      "img_idx": 1,
+      "chunk_idx": 1
+    },
+    "877063__0__0": {
+      "article_id": "877063",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "877063__1__0": {
+      "article_id": "877063",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "877063__1__1": {
+      "article_id": "877063",
+      "img_idx": 1,
+      "chunk_idx": 1
+    },
+    "877096__0__0": {
+      "article_id": "877096",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "877096__1__0": {
+      "article_id": "877096",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "877096__1__1": {
+      "article_id": "877096",
+      "img_idx": 1,
+      "chunk_idx": 1
+    },
+    "877371__0__0": {
+      "article_id": "877371",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "877371__1__0": {
+      "article_id": "877371",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "877371__1__1": {
+      "article_id": "877371",
+      "img_idx": 1,
+      "chunk_idx": 1
+    },
+    "877374__0__0": {
+      "article_id": "877374",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "877374__1__0": {
+      "article_id": "877374",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "877374__1__1": {
+      "article_id": "877374",
+      "img_idx": 1,
+      "chunk_idx": 1
+    },
+    "877384__0__0": {
+      "article_id": "877384",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "877384__1__0": {
+      "article_id": "877384",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "877387__0__0": {
+      "article_id": "877387",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "877387__1__0": {
+      "article_id": "877387",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "878102__0__0": {
+      "article_id": "878102",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "878102__1__0": {
+      "article_id": "878102",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "878102__1__1": {
+      "article_id": "878102",
+      "img_idx": 1,
+      "chunk_idx": 1
+    },
+    "878129__0__0": {
+      "article_id": "878129",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "878129__1__0": {
+      "article_id": "878129",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "878646__0__0": {
+      "article_id": "878646",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "878646__1__0": {
+      "article_id": "878646",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "878833__0__0": {
+      "article_id": "878833",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "878833__1__0": {
+      "article_id": "878833",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "879084__0__0": {
+      "article_id": "879084",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "879084__1__0": {
+      "article_id": "879084",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "879084__1__1": {
+      "article_id": "879084",
+      "img_idx": 1,
+      "chunk_idx": 1
+    },
+    "879087__0__0": {
+      "article_id": "879087",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "879087__1__0": {
+      "article_id": "879087",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "879087__1__1": {
+      "article_id": "879087",
+      "img_idx": 1,
+      "chunk_idx": 1
+    },
+    "879363__0__0": {
+      "article_id": "879363",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "879363__1__0": {
+      "article_id": "879363",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "879363__1__1": {
+      "article_id": "879363",
+      "img_idx": 1,
+      "chunk_idx": 1
+    },
+    "880271__0__0": {
+      "article_id": "880271",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "880271__1__0": {
+      "article_id": "880271",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "880271__1__1": {
+      "article_id": "880271",
+      "img_idx": 1,
+      "chunk_idx": 1
+    },
+    "880457__0__0": {
+      "article_id": "880457",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "880457__0__1": {
+      "article_id": "880457",
+      "img_idx": 0,
+      "chunk_idx": 1
+    },
+    "880457__1__0": {
+      "article_id": "880457",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "880519__0__0": {
+      "article_id": "880519",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "880519__0__1": {
+      "article_id": "880519",
+      "img_idx": 0,
+      "chunk_idx": 1
+    },
+    "880519__0__2": {
+      "article_id": "880519",
+      "img_idx": 0,
+      "chunk_idx": 2
+    },
+    "880519__1__0": {
+      "article_id": "880519",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "880519__2__0": {
+      "article_id": "880519",
+      "img_idx": 2,
+      "chunk_idx": 0
+    },
+    "880846__0__0": {
+      "article_id": "880846",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "880846__1__0": {
+      "article_id": "880846",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "880846__1__1": {
+      "article_id": "880846",
+      "img_idx": 1,
+      "chunk_idx": 1
+    },
+    "880858__0__0": {
+      "article_id": "880858",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "880858__1__0": {
+      "article_id": "880858",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "880858__1__1": {
+      "article_id": "880858",
+      "img_idx": 1,
+      "chunk_idx": 1
+    },
+    "880960__0__0": {
+      "article_id": "880960",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "880960__1__0": {
+      "article_id": "880960",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "880960__1__1": {
+      "article_id": "880960",
+      "img_idx": 1,
+      "chunk_idx": 1
+    },
+    "881098__0__0": {
+      "article_id": "881098",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "881098__0__1": {
+      "article_id": "881098",
+      "img_idx": 0,
+      "chunk_idx": 1
+    },
+    "881098__0__2": {
+      "article_id": "881098",
+      "img_idx": 0,
+      "chunk_idx": 2
+    },
+    "881540__0__0": {
+      "article_id": "881540",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "881540__1__0": {
+      "article_id": "881540",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "881540__1__1": {
+      "article_id": "881540",
+      "img_idx": 1,
+      "chunk_idx": 1
+    },
+    "881591__0__0": {
+      "article_id": "881591",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "881679__0__0": {
+      "article_id": "881679",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "881679__1__0": {
+      "article_id": "881679",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "881679__1__1": {
+      "article_id": "881679",
+      "img_idx": 1,
+      "chunk_idx": 1
+    },
+    "881685__0__0": {
+      "article_id": "881685",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "881685__1__0": {
+      "article_id": "881685",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "881707__0__0": {
+      "article_id": "881707",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "881707__0__1": {
+      "article_id": "881707",
+      "img_idx": 0,
+      "chunk_idx": 1
+    },
+    "881707__0__2": {
+      "article_id": "881707",
+      "img_idx": 0,
+      "chunk_idx": 2
+    },
+    "881707__1__0": {
+      "article_id": "881707",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "881768__0__0": {
+      "article_id": "881768",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "881768__0__1": {
+      "article_id": "881768",
+      "img_idx": 0,
+      "chunk_idx": 1
+    },
+    "881861__0__0": {
+      "article_id": "881861",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "881861__1__0": {
+      "article_id": "881861",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "881861__1__1": {
+      "article_id": "881861",
+      "img_idx": 1,
+      "chunk_idx": 1
+    },
+    "881867__0__0": {
+      "article_id": "881867",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "881867__1__0": {
+      "article_id": "881867",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "881871__0__0": {
+      "article_id": "881871",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "881871__1__0": {
+      "article_id": "881871",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "881872__0__0": {
+      "article_id": "881872",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "881872__1__0": {
+      "article_id": "881872",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "881872__1__1": {
+      "article_id": "881872",
+      "img_idx": 1,
+      "chunk_idx": 1
+    },
+    "881984__0__0": {
+      "article_id": "881984",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "881984__0__1": {
+      "article_id": "881984",
+      "img_idx": 0,
+      "chunk_idx": 1
+    },
+    "881984__0__2": {
+      "article_id": "881984",
+      "img_idx": 0,
+      "chunk_idx": 2
+    },
+    "881995__0__0": {
+      "article_id": "881995",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "882001__0__0": {
+      "article_id": "882001",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "882001__0__1": {
+      "article_id": "882001",
+      "img_idx": 0,
+      "chunk_idx": 1
+    },
+    "882001__1__0": {
+      "article_id": "882001",
+      "img_idx": 1,
+      "chunk_idx": 0
+    },
+    "882007__0__0": {
+      "article_id": "882007",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "882007__0__1": {
+      "article_id": "882007",
+      "img_idx": 0,
+      "chunk_idx": 1
+    },
+    "882007__0__2": {
+      "article_id": "882007",
+      "img_idx": 0,
+      "chunk_idx": 2
+    },
+    "882086__0__0": {
+      "article_id": "882086",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "882137__0__0": {
+      "article_id": "882137",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "882137__0__1": {
+      "article_id": "882137",
+      "img_idx": 0,
+      "chunk_idx": 1
+    },
+    "882137__0__2": {
+      "article_id": "882137",
+      "img_idx": 0,
+      "chunk_idx": 2
+    },
+    "882191__0__0": {
+      "article_id": "882191",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "882191__0__1": {
+      "article_id": "882191",
+      "img_idx": 0,
+      "chunk_idx": 1
+    },
+    "882191__0__2": {
+      "article_id": "882191",
+      "img_idx": 0,
+      "chunk_idx": 2
+    },
+    "882334__0__0": {
+      "article_id": "882334",
+      "img_idx": 0,
+      "chunk_idx": 0
+    },
+    "882334__0__1": {
+      "article_id": "882334",
+      "img_idx": 0,
+      "chunk_idx": 1
+    },
+    "882334__0__2": {
+      "article_id": "882334",
+      "img_idx": 0,
+      "chunk_idx": 2
+    },
+    "882334__1__0": {
+      "article_id": "882334",
+      "img_idx": 1,
+      "chunk_idx": 0
+    }
+  }
+}
